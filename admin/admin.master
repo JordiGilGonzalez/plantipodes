@@ -1,0 +1,86 @@
+﻿<%@ Master Language="VB" CodeFile="admin.master.vb" Inherits="admin" AutoEventWireup="false"  EnableViewState="false" ViewStateMode="Disabled" %>
+
+<!DOCTYPE html>
+
+<html lang="ca" xmlns="http://www.w3.org/1999/xhtml" translate="no">
+<head runat="server">
+	<meta http-equiv="Vary" content="Accept-Encoding" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="application-name" content="Plantipodes" />
+	<meta name="origen" content="http://plantipodes.cat" />
+	<meta name="lang" content="ca" />
+	<meta name="locality" content="Barcelona, Catalunya" />
+	<meta name="revisit-after" content="7" />
+	<meta name="identifier-url" content="http://plantipodes.cat" />
+	<link rel="canonical" href="http://plantipodes.cat" />
+	<title>Fruits de Bosc</title>
+	<asp:PlaceHolder runat="server">
+		<%: Scripts.Render("~/bundles/modernizr") %>
+	</asp:PlaceHolder>
+	<link href="../Content/bootswatch/cerulean/bootstrap.min.css" rel="stylesheet" />
+	<link href="Content/site.min.css" rel="stylesheet" />
+	<asp:ContentPlaceHolder ID="HeadContent" runat="server">
+	</asp:ContentPlaceHolder>
+</head>
+<body>
+	<form id="form1" runat="server">
+		<asp:ScriptManager ID="ScriptManager1" runat="server" LoadScriptsBeforeUI="false" EnableCdn="true" EnableScriptGlobalization="True">
+			<scripts>
+				<asp:scriptreference name="jquery" path="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js" />
+				<asp:scriptreference name="jquery.ui.combined" />
+				<asp:scriptreference name="WebForms.js" path="~/Scripts/WebForms/WebForms.js" />
+				<asp:scriptreference name="WebUIValidation.js" path="~/Scripts/WebForms/WebUIValidation.js" />
+				<asp:scriptreference name="MenuStandards.js" path="~/Scripts/WebForms/MenuStandards.js" />
+				<asp:scriptreference name="GridView.js" path="~/Scripts/WebForms/GridView.js" />
+				<asp:scriptreference name="DetailsView.js" path="~/Scripts/WebForms/DetailsView.js" />
+				<asp:scriptreference name="TreeView.js" path="~/Scripts/WebForms/TreeView.js" />
+				<asp:scriptreference name="WebParts.js" path="~/Scripts/WebForms/WebParts.js" />
+				<asp:scriptreference name="Focus.js" path="~/Scripts/WebForms/Focus.js" />
+				<asp:scriptreference name="WebFormsBundle" />
+				<asp:scriptreference name="bootstrap" path="~/Scripts/bootstrap.js" />
+				<asp:scriptreference path="~/Scripts/ckeditor/ckeditor.js" />
+			</scripts>
+		</asp:ScriptManager>
+		<div class="container-fluid">
+			<header>
+				<div class="row">
+					<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+						<div class="container-fluid">
+							<div class="navbar-header">
+								<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+									<span class="sr-only">Toggle navigation</span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+								</button>
+							</div>
+							<div class="navbar-collapse collapse">
+								<ul class="nav navbar-nav">
+									<li><a href="default.aspx" title="Fruits de Bosc" name="Fruits de Bosc">Fruits de Bosc</a></li>
+									<li><a href="thymus.aspx" title="Introducció" name="Introducció">Thymus</a></li>
+									<li><a href="asparagus.aspx" title="Introducció" name="Introducció">Asparagus</a></li>
+									<li><a href="lng.aspx" title="Llengües / Languages" name="Llengües / Languages">Llengües</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</header>
+			<div class="row">
+				<section class="col-xs-12 col-sm-12 col-md-12 col-lg-12" id="contingut">
+					<asp:ContentPlaceHolder ID="BodyContent" runat="server" />
+				</section>
+			</div>
+			<footer>
+				<div class="container-fluid center-block">
+					<section class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+						&copy; 2017
+					</section>
+				</div>
+			</footer>
+		</div>
+	</form>
+</body>
+</html>
